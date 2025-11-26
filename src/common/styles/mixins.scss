@@ -1,0 +1,81 @@
+@use "breakpoints";
+@use "colors";
+@use "variables";
+
+@mixin ltrStyles {
+  [dir="ltr"] & {
+    @content;
+  }
+}
+
+@mixin rtlStyles {
+  [dir="rtl"] & {
+    @content;
+  }
+}
+
+@mixin desktopOnly {
+  @media all and (max-width: breakpoints.$bp-desktop-mobile + 1px) {
+    display: none;
+  }
+}
+
+@mixin mobileOnly {
+  @media all and (min-width: breakpoints.$bp-desktop-mobile) {
+    display: none;
+  }
+}
+
+@mixin desktopOnlyStyles {
+  @media all and (min-width: breakpoints.$bp-desktop-mobile + 1px) {
+    @content;
+  }
+}
+
+@mixin smallDesktopOnlyStyles {
+  @media all and (max-width: breakpoints.$bp-desktop-sm + 1px) {
+    @content;
+  }
+}
+
+@mixin mobileXXLOnlyStyles {
+  @media all and (max-width: breakpoints.$bp-mobile-xxl + 1px) {
+    @content;
+  }
+}
+
+@mixin mediumDesktopOnlyStyles {
+  @media all and (max-width: breakpoints.$bp-desktop-m) {
+    @content;
+  }
+}
+
+@mixin mediumLargeDesktopOnlyStyles {
+  @media all and (max-width: breakpoints.$bp-desktop-ml) {
+    @content;
+  }
+}
+
+@mixin largeDesktopOnlyStyles {
+  @media all and (max-width: breakpoints.$bp-desktop-l + 1px) {
+    @content;
+  }
+}
+
+@mixin mobileOnlyStyles {
+  @media all and (max-width: breakpoints.$bp-desktop-mobile) {
+    @content;
+  }
+}
+
+@mixin mobileLOnlyStyles {
+  @media all and (max-width: breakpoints.$bp-mobile-l) {
+    @content;
+  }
+}
+
+@mixin mobileMOnlyStyles {
+  @media all and (max-width: breakpoints.$bp-mobile-m) {
+    @content;
+  }
+}

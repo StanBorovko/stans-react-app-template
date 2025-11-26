@@ -1,0 +1,49 @@
+@use "../../../styles/mixins";
+
+$sizeDesktop: 2.5rem;
+$sizeSmallDesktop: 2rem;
+$sizeMobile: 1.5rem;
+
+.container {
+  width: $sizeDesktop;
+  height: $sizeDesktop;
+  border: none;
+  border-radius: 50%;
+  white-space: nowrap;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  @include mixins.smallDesktopOnlyStyles {
+    width: $sizeSmallDesktop;
+    height: $sizeSmallDesktop;
+  }
+  @include mixins.mobileXXLOnlyStyles {
+    width: $sizeMobile;
+    height: $sizeMobile;
+  }
+
+  &:disabled {
+    opacity: 0.3;
+    cursor: default;
+  }
+
+  &:enabled:active {
+    transform: translate(0em, 0.125rem);
+  }
+
+  .label {
+    font-weight: bold;
+    letter-spacing: 0.05rem;
+    padding: 1rem;
+    display: flex;
+    position: relative;
+  }
+
+  .icon {
+    width: 24px;
+    height: 24px;
+    margin: 0 0.5rem 0 -0.5rem;
+  }
+}

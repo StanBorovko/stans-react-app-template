@@ -1,0 +1,29 @@
+.container {
+  border: none;
+  white-space: nowrap;
+  display: inline-block;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 700;
+  background: transparent;
+
+  &:disabled {
+    opacity: 0.3;
+    cursor: default;
+  }
+
+  &:enabled:active {
+    transform: translate(0em, 0.125rem);
+  }
+
+  .label {
+    position: relative;
+    font-size: 1rem;
+  }
+
+  .icon {
+    width: 24px;
+    height: 24px;
+    margin: 0 -0.5rem 0 0.5rem;
+  }
+}

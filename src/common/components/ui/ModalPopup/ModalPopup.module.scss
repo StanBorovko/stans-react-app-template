@@ -1,0 +1,33 @@
+@use "../../../styles/mixins";
+
+.modalContainer {
+  position: fixed;
+  padding: 1.75rem;
+  border: 0.125rem solid;
+  border-radius: 0.375rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  @include mixins.mobileXXLOnlyStyles {
+    padding: 1rem;
+  }
+
+  @include mixins.mediumDesktopOnlyStyles {
+    width: 98%;
+  }
+}
+
+.overlay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.75);
+  z-index: 10;
+}

@@ -1,0 +1,30 @@
+@import "src/common/styles/mixins";
+
+.loginContainer {
+  height: 46.875rem;
+  width: 35.625rem;
+  padding: 5rem 7.625rem;
+  margin: 0 auto;
+
+  @include largeDesktopOnlyStyles {
+    max-width: 100%;
+    height: 100%;
+    padding: 1.5rem 1.5rem 0;
+  }
+
+  .forgotPasswordLink {
+    padding: 8.5rem 0 1rem;
+
+    @include mobileOnlyStyles {
+      padding: 1rem 0;
+    }
+  }
+
+  .registerLink {
+    padding-bottom: 3.25rem;
+
+    @include mobileOnlyStyles {
+      padding-bottom: 1.5rem;
+    }
+  }
+}
